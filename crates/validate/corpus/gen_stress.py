@@ -16,6 +16,8 @@ Usage:
   python3 gen_stress.py --preset monster --seed 7 -o /tmp/m.docx
   python3 gen_stress.py --paragraphs 500 --comment-threads 40 -o /tmp/x.docx
 """
+import utils.transport
+import utils.session
 import argparse, binascii, io, os, random, struct, sys, zipfile, zlib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
